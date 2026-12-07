@@ -34,6 +34,7 @@ def main():
     test = ft_filter(lambda x: x < 3, list1)
     for i in test:
         print(i)
+    print("---------")
     test2 = ft_filter(None, list1)
     for i in test2:
         print(i)
